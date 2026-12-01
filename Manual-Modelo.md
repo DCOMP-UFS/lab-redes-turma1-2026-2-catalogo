@@ -1,76 +1,67 @@
-# 📘 Manual Executivo: [Nome Comercial do Serviço]
+# 📘 Manual Executivo: LabSense
 
-<!-- INSTRUÇÃO: O Nome Comercial do Serviço é um nome fictício baseado no tipo de serviço e aplicação. Utilize nomes que funcionem como marketing, que lembre a funcionalidade ou área de aplicação (interesse de seus clientes) -->
-
-> **Empresa Fornecedora:** [Nome Sobrenome do Aluno]  
-> **Categoria do Serviço:** [Ex: Monitoramento de Rede / Segurança e Firewall / Gestão de Wi-Fi / Inventário de Ativos]  
+> **Empresa Fornecedora:** Pedro Guilherme Andrade Oliveira  
+> **Categoria do Serviço:** Monitoramento e Segurança  
 > **Modelo de Implantação:** Instalação Local (na infraestrutura do cliente) realizada pela nossa equipe
 
 ---
 
 ## 1. O que é e para que serve?
 
-<!-- INSTRUÇÃO: Explique em linguagem simples, sem siglas técnicas (evite SNMP, VLAN, SSH, ICMP) e SEM citar o nome do software open-source original. Foque no problema de negócio que o serviço resolve. -->
-
-O **[Nome Comercial do Serviço]** é uma solução instalada diretamente na rede da sua empresa para ajudar gestores a [descrever o objetivo principal em uma frase, ex: manter a internet estável / proteger os dados internos / controlar o acesso à rede] com total privacidade e controle local.
+O **LabSense** é uma solução instalada diretamente na rede da sua empresa para ajudar gestores a acompanhar em tempo real o funcionamento de ambientes, sensores e equipamentos críticos com total privacidade e controle local.
 
 **Principais benefícios para a empresa:**
-* **[Benefício 1 - Ex: Autonomia e Privacidade]:** [Explicação prática, ex: Todos os dados e registros ficam armazenados dentro da própria empresa, sem depender de internet externa para funcionar.]
-* **[Benefício 2 - Ex: Prevenção de falhas]:** [Explicação prática, ex: Identifica imediatamente quando um cabo, antena Wi-Fi ou link de internet apresenta problema.]
-* **[Benefício 3 - Ex: Relatórios para decisão]:** [Explicação prática, ex: Gera painéis simples para o gestor acompanhar o uso da rede e planejar investimentos.]
+* **Autonomia e Privacidade:** Todos os dados, medições e registros ficam armazenados dentro da própria empresa, sem depender de internet externa ou mensalidades em nuvem para funcionar.
+* **Prevenção de Falhas:** Identifica imediatamente variações anormais de temperatura, umidade, energia ou perda de comunicação nos pontos monitorados, permitindo agir antes que um equipamento pare.
+* **Relatórios para Decisão:** Gera painéis simples e visuais para o gestor acompanhar o desempenho dos ambientes e planejar manutenções ou investimentos.
 
 ---
 
 ## 2. Como funciona a contratação e implantação local
 
-<!-- INSTRUÇÃO: Deixe claro que o sistema roda na infraestrutura física do cliente, mas quem faz todo o trabalho técnico de instalação é a empresa do aluno. -->
+Diferente de sistemas que dependem de mensalidades em nuvem, o **LabSense** é implantado **dentro da sua empresa**, garantindo velocidade máxima na rede interna:
 
-Diferente de sistemas que dependem de mensalidades em nuvem, o **[Nome Comercial do Serviço]** é implantado **dentro da sua empresa**, garantindo velocidade máxima na rede interna:
-
-1. **Aquisição dos Equipamentos:** Sua empresa providencia o computador/servidor local e os itens básicos listados na tabela abaixo.
-2. **Instalação Chave na Mão:** A equipe técnica da **[Nome da Empresa do Aluno]** realiza toda a instalação do sistema, configuração de segurança e integração com os equipamentos da sua rede.
+1. **Aquisição dos Equipamentos:** Sua empresa providencia o servidor local e os itens de infraestrutura listados na tabela abaixo.
+2. **Instalação Chave na Mão:** A equipe técnica de **Pedro Guilherme Andrade Oliveira** realiza toda a instalação do sistema, configuração de segurança, montagem dos painéis e integração com os equipamentos da sua rede.
 3. **Acesso Interno Simplificado:** Após a instalação, o gestor acessa os painéis pelo navegador de qualquer computador conectado à rede da empresa (ou via acesso remoto seguro).
 
 ---
 
 ## 3. Lista de Compras: Equipamentos Necessários (Infraestrutura Local)
 
-<!-- INSTRUÇÃO: Como o software será instalado LOCALMENTE, especifique aqui o servidor/máquina onde o sistema vai rodar e os equipamentos de rede compatíveis que o cliente precisa ter ou comprar. Use linguagem comercial para o setor de compras. -->
-
 Para que nossa equipe instale o sistema e ele opere sem lentidão, sua empresa precisará disponibilizar a seguinte estrutura física local:
 
 | Equipamento | Especificação Mínima (Para Cotação) | Obrigatório? | Para que serve na solução? |
 | :--- | :--- | :---: | :--- |
-| **[Ex: Servidor Local / Mini PC Dedicado]** | [Ex: Processador Quad-Core (i5 ou equivalente), 8GB RAM, 240GB SSD, 1 ou 2 portas de rede Gigabit] | Sim | **Equipamento principal** onde o software será instalado e onde os dados ficarão armazenados. |
-| **[Ex: Roteador / Gateway Principal]** | [Ex: Roteador corporativo com suporte a gerenciamento] | Sim | Ponto de entrada da internet que será gerenciado/monitorado pelo sistema. |
-| **[Ex: Switch de Rede]** | [Ex: Switch Gigabit de 16 ou 24 portas (gerenciável)] | Opcional | Distribui a rede nos setores e permite identificar falhas físicas por sala/porta. |
-| **[Ex: Nobreak]** | [Ex: Nobreak de 600VA a 1200VA] | Recomendado | Protege o servidor local contra quedas de energia e evita perda de dados ou desligamentos bruscos. |
+| **Servidor Local Dedicado (Porte Intermediário)** | Processador de porte intermediário (Intel i7/Xeon ou equivalente), 16GB RAM, 512GB SSD, 2 portas de rede Gigabit | Sim | **Equipamento principal** onde o sistema será instalado e onde os dados e históricos de medições ficarão armazenados com alto desempenho. |
+| **Roteador / Gateway Corporativo** | Roteador corporativo compatível com gerenciamento e isolamento de setores | Sim | Ponto de entrada da rede que organiza o acesso com segurança e separa os equipamentos monitorados dos demais computadores. |
+| **Switch de Rede Gerenciável** | Switch Gigabit de 24 portas (gerenciável) | Sim | Distribui a rede nos setores e conecta o servidor local e os pontos de monitoramento com estabilidade. |
+| **Sensores de Ambiente** | Módulos de medição compatíveis com rede local (temperatura, umidade ou energia) | Opcional | Coletam as medições físicas das salas e enviam as leituras continuamente para os painéis. |
+| **Nobreak** | Nobreak senoidal de 1200VA a 3000VA | Recomendado | Protege o servidor local e os equipamentos de rede contra quedas de energia, evitando perda de dados ou desligamentos bruscos. |
 
-> **Resumo para o Setor de Compras:** [Escreva uma frase resumindo o que precisa ser comprado. Ex: "Caso a empresa já possua rede cabeada e roteador funcionando, o único investimento em hardware será a compra de 1 computador/servidor dedicado de porte básico e 1 nobreak."]
+> **Resumo para o Setor de Compras:** O investimento contempla um servidor local dedicado de porte intermediário, nobreak de proteção e, conforme a estrutura atual do prédio, switches gerenciáveis e roteador corporativo compatíveis com a segmentação segura da rede.
 
 ---
 
 ## 4. Acesso à Versão de Demonstração na Nuvem (Test Drive)
 
-<!-- INSTRUÇÃO: Disponibilize uma instância rodando na nuvem AWS (turma de lab) para o gestor testar antes de comprar os equipamentos locais. Lembre-se de ocultar qualquer nome ou logotipo do software original. -->
-
 Antes de adquirir os equipamentos ou agendar a instalação local, você pode testar todas as funcionalidades do sistema através do nosso ambiente de demonstração hospedado na nuvem:
 
-* **Link de Acesso (Nuvem):** `[https://inserir-link-da-demo-na-nuvem.com]`
-* **Usuário:** `[usuario@demo.com]`
-* **Senha:** `[S1mples]`
+* **Link de Acesso (Nuvem):** `ip elástico`
+* **Usuário:** `gestor@labsense.com`
+* **Senha:** `LabSense2026`
 
 ### Roteiro de Avaliação Rápida (3 minutos):
-1. **Painel Principal:** Ao entrar, observe [descrever o que o gestor vê primeiro, ex: o resumo visual de todos os equipamentos conectados e o status de funcionamento].
-2. **Simulação Prática:** Clique no menu **[Nome do Menu 1]** para visualizar [ex: como o sistema registra e exibe alertas de falha ou consumo].
-3. **Relatórios Gerenciais:** Acesse **[Nome do Menu 2]** para ver [ex: os gráficos prontos para apresentação à diretoria].
+1. **Painel Principal:** Ao entrar, observe o resumo visual de todos os pontos monitorados e os indicadores instantâneos de funcionamento.
+2. **Simulação Prática:** Clique no menu **Painéis** e abra **LabSense — Monitoramento de Ambientes** para visualizar as leituras em tempo real e os registros de alerta.
+3. **Relatórios Gerenciais:** Acesse o menu **Dispositivos** e selecione **Sensor-Ambiente-CT12** para consultar os gráficos e o histórico recente de medições com data e hora.
 
-*(Nota: Este ambiente na nuvem utiliza dados fictícios apenas para demonstração e é reiniciado automaticamente a cada [X] horas).*
+*(Nota: Este ambiente na nuvem utiliza dados fictícios apenas para demonstração e é reiniciado automaticamente a cada 24 horas).*
 
 ---
 
 ## 5. Suporte e Implantação
 
-* **Empresa Responsável:** [Nome Sobrenome do Aluno]
-* **Consultor Técnico:** [Nome do Aluno]
-* **Prazo de Instalação Local:** [Ex: 1 a 2 dias úteis após a entrega dos equipamentos na empresa]
+* **Empresa Responsável:** Pedro Guilherme Andrade Oliveira
+* **Consultor Técnico:** Pedro Guilherme Andrade Oliveira
+* **Prazo de Instalação Local:** 1 a 2 dias úteis após a entrega dos equipamentos na empresa
