@@ -136,8 +136,8 @@ Para utilizar a solução, é necessário disponibilizar os seguintes recursos:
 Antes de contratar a solução, os interessados podem conhecer a plataforma por meio do ambiente disponibilizado pela DOXA TECH, hospedado na infraestrutura de nuvem da Amazon Web Services (AWS).
 
 * **Link de Acesso:** https://doxatech.kozow.com
-* **Usuário:** Disponibilizado pela equipe técnica para demonstração.
-* **Senha:** Disponibilizada pela equipe técnica para demonstração.
+* **Usuário:** usuario@exemplo
+* **Senha:** senha1234
 
 ### Roteiro de Avaliação Rápida (3 minutos):
 
